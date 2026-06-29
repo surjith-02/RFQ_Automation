@@ -1,0 +1,48 @@
+# Environment variables & Secrets
+.env
+.env*.local
+
+# Database & Storage
+*.db
+*.sqlite
+storage/
+postgres_data/
+redis_data/
+minio_data/
+n8n_data/
+
+# Python caches & build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv/
+.env/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Node/Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+.stylelintcache
+
+# IDEs & System
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
